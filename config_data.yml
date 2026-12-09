@@ -69,7 +69,7 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_Multiple
-    path_pattern: '*.xml'
+    path_pattern: 'data/*.xml'
     dsd: 'datastructure.xml'
     dimension_map:
       REF_AREA|[MU]: ''
