@@ -84,7 +84,7 @@ inputs:
     import_series_attributes: true
     import_observation_attributes: false
     import_codes: true
-     skip_indicators:
+    skip_indicators:
       - 1.1.1
       - 1.1.2
       - 1.2.1
