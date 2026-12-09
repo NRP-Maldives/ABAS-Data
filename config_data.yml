@@ -68,8 +68,8 @@ inputs:
 
 
 #  for data in remote xml (SDMX) files
-  - class: InputSdmxMl_Structure
-    source: data/*.xml
+  - class: InputSdmxMl_Multiple
+    source: 'Mauritius.xml'
     dsd: 'datastructure.xml'
     dimension_map:
       REF_AREA|[MU]: ''
