@@ -68,7 +68,7 @@ inputs:
 
 
 #  for data in remote xml (SDMX) files
-  - class: InputSdmxMl_Structure
+  - class: InputSdmxMl_StructureSpecific
     source: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/data/Mauritius.xml
     dsd: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
