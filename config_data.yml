@@ -68,11 +68,11 @@ inputs:
 
 
 #  for data in remote xml (SDMX) files
-  - class: InputSdmxMl_Structure
-  #  source: [DATA SOURCE URL]
-  #  dsd: [DSD SOURCE URL]
-  #  dimension_map:
-  #    REF_AREA|[COUNTRYCODE]: ''
+  - class: InputSdmxMl_Multiple
+    source: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/data/Mauritius.xml
+    dsd: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/datastructure.xml
+    dimension_map:
+      REF_AREA|[MU]: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
@@ -84,8 +84,8 @@ inputs:
     import_series_attributes: true
     import_observation_attributes: false
     import_codes: true
-  #  indicator_id_map:
-  #   [SDG/NATIONAL SERIES CODE]: [ABAS INDICATOR CODE]
+    indicator_id_map:
+     'SE_ADT_ACTS': ABAS1-9-1
     skip_indicators:
       - 1.1.1
       - 1.1.2
@@ -279,7 +279,11 @@ inputs:
       - 17.14.1
       - 17.15.1
       - 17.17.1
-      - 17.18.2  
+      - 17.18.2
+    
+
+
+
 
 #  the indicator configuration files for each indicator
   - class: InputYamlMeta
