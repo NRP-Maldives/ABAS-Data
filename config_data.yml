@@ -84,8 +84,6 @@ inputs:
     import_series_attributes: true
     import_observation_attributes: false
     import_codes: true
-    indicator_id_map:
-     'SE_ADT_ACTS' : ABAS1-9-1
      skip_indicators:
       - 1.1.1
       - 1.1.2
