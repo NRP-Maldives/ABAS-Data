@@ -69,10 +69,10 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_Structure
-  #  source: [DATA SOURCE URL]
-  #  dsd: [DSD SOURCE URL]
-  #  dimension_map:
-  #    REF_AREA|[COUNTRYCODE]: ''
+    source: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/data/Mauritius.xml
+    dsd: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/datastructure.xml
+    dimension_map:
+      REF_AREA|[MU]: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
@@ -84,8 +84,8 @@ inputs:
     import_series_attributes: true
     import_observation_attributes: false
     import_codes: true
-  #  indicator_id_map:
-  #   [SDG/NATIONAL SERIES CODE]: [ABAS INDICATOR CODE]
+    indicator_id_map:
+     SE_ADT_ACTS: ABAS1-9-1
     skip_indicators:
       - 1.1.1
       - 1.1.2
