@@ -70,7 +70,7 @@ inputs:
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_Multiple
     source: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/data/Mauritius.xml
-    dsd: 'datastructure.xml'
+    dsd: https://raw.githubusercontent.com/NRP-Maldives/SDG-Data/refs/heads/develop/datastructure.xml
     dimension_map:
       REF_AREA|[MU]: ''
     drop_dimensions:
