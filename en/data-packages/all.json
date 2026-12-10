@@ -3,30 +3,6 @@
   "title": "All indicators",
   "resources": [
     {
-      "path": "ABAS1-1-1/data.csv",
-      "name": "ABAS1-1-1",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Year"
-          },
-          {
-            "name": "Value",
-            "type": "integer",
-            "title": "Value"
-          }
-        ]
-      },
-      "title": "ABAS1-1-1"
-    },
-    {
       "path": "ABAS2-8-2/data.csv",
       "name": "ABAS2-8-2",
       "profile": "tabular-data-resource",
