@@ -1,28 +1,28 @@
-Year,SERIES,REF_AREA,SEX,URBANISATION,EDUCATION_LEV,UNIT_MEASURE,Value
-2022,SE_TOT_CPLR,,,,ISCED11_1,PT,99.49
-2022,SE_TOT_CPLR,,,U,ISCED11_1,PT,99.46
-2022,SE_TOT_CPLR,,,R,ISCED11_1,PT,99.51
-2022,SE_TOT_CPLR,,,,ISCED11_2,PT,97.77
-2022,SE_TOT_CPLR,,,U,ISCED11_2,PT,98.42
-2022,SE_TOT_CPLR,,,R,ISCED11_2,PT,97.08
-2022,SE_TOT_CPLR,,,,ISCED11_3,PT,54.14
-2022,SE_TOT_CPLR,,,U,ISCED11_3,PT,55.63
-2022,SE_TOT_CPLR,,,R,ISCED11_3,PT,52.89
-2022,SE_TOT_CPLR,,F,,ISCED11_1,PT,99.61
-2022,SE_TOT_CPLR,,F,U,ISCED11_1,PT,99.62
-2022,SE_TOT_CPLR,,F,R,ISCED11_1,PT,99.6
-2022,SE_TOT_CPLR,,F,,ISCED11_2,PT,98.44
-2022,SE_TOT_CPLR,,F,U,ISCED11_2,PT,99.07
-2022,SE_TOT_CPLR,,F,R,ISCED11_2,PT,97.64
-2022,SE_TOT_CPLR,,F,,ISCED11_3,PT,44.46
-2022,SE_TOT_CPLR,,F,U,ISCED11_3,PT,48.92
-2022,SE_TOT_CPLR,,F,R,ISCED11_3,PT,39.56
-2022,SE_TOT_CPLR,,M,,ISCED11_1,PT,99.39
-2022,SE_TOT_CPLR,,M,U,ISCED11_1,PT,99.32
-2022,SE_TOT_CPLR,,M,R,ISCED11_1,PT,99.44
-2022,SE_TOT_CPLR,,M,,ISCED11_2,PT,97.19
-2022,SE_TOT_CPLR,,M,U,ISCED11_2,PT,97.77
-2022,SE_TOT_CPLR,,M,R,ISCED11_2,PT,96.65
-2022,SE_TOT_CPLR,,M,,ISCED11_3,PT,59.93
-2022,SE_TOT_CPLR,,M,U,ISCED11_3,PT,60.71
-2022,SE_TOT_CPLR,,M,R,ISCED11_3,PT,59.38
+Year,SERIES,Reference area,Sex,Degree of urbanisation,Education level,UNIT_MEASURE,Value
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,,Primary education,Percent,99.49
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Urban,Primary education,Percent,99.46
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Rural,Primary education,Percent,99.51
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,,Lower secondary education,Percent,97.77
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Urban,Lower secondary education,Percent,98.42
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Rural,Lower secondary education,Percent,97.08
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,,Upper secondary education,Percent,54.14
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Urban,Upper secondary education,Percent,55.63
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Rural,Upper secondary education,Percent,52.89
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,,Primary education,Percent,99.61
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Urban,Primary education,Percent,99.62
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Rural,Primary education,Percent,99.6
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,,Lower secondary education,Percent,98.44
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Urban,Lower secondary education,Percent,99.07
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Rural,Lower secondary education,Percent,97.64
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,,Upper secondary education,Percent,44.46
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Urban,Upper secondary education,Percent,48.92
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Rural,Upper secondary education,Percent,39.56
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,,Primary education,Percent,99.39
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Urban,Primary education,Percent,99.32
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Rural,Primary education,Percent,99.44
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,,Lower secondary education,Percent,97.19
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Urban,Lower secondary education,Percent,97.77
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Rural,Lower secondary education,Percent,96.65
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,,Upper secondary education,Percent,59.93
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Urban,Upper secondary education,Percent,60.71
+2022,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Rural,Upper secondary education,Percent,59.38
